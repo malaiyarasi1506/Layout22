@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="about.css">
+</head>
+<body>
+     <nav class="navbar">
+    <div class="logo-section">
+      <img src="image 64.png" alt="Airnew Logo" class="logo" />
+      <span class="brand-name">airnew</span>
+       <input type="text" placeholder="Search..." class="search-bar" />
+    </div>
+    <ul class="nav-links">
+       <li class="nav-item active"><a href="index.html">Home</a></li>
+      <li class="nav-item"><a href="product.html">Products</a></li>
+      <li class="nav-item"><a href="gallery.html">Gallery</a></li>
+      <li class="nav-item"><a href="blog.html">Blogs</a></li>
+      <li class="nav-item"><a href="contact.html">Contact us</a></li>
+      <li class="nav-item"><a href="#">About us</a></li>
+    </ul>
+    <div class="nav-icons">
+     
+      <img src="Photo by Clem Onojeghuo.png" alt="Profile" class="icon profile" />
+      <span class="icon"><i class="fa-regular fa-heart" style="color:#2979FF;"></i></span>
+      <span class="icon"><i class="fa-solid fa-cart-shopping" style="color: #2979FF;"></i></span>
+      <span class="icon"><i class="fa-regular fa-bell" style="color: #2979FF;"></i></span>
+    </div>
+    </nav>
+     <section class="about-airpad">
+    <div class="text-content">
+      <h3>About AirPad – Redefining Everyday Comfort & Technology</h3>
+      <p>
+        At AirPad, we believe technology should be simple, stylish, and seamless.
+        Our mission is to design smart products that blend innovation with comfort,
+        making your daily life easier and more connected. From cutting-edge wearables
+        to premium accessories, every AirPad product is crafted with precision,
+        durability, and user-friendly design at its core.
+      </p>
+       <div class="image-content">
+      <img src="image 102.png" alt="Futuristic tech interface" />
+    </div>
+      <p class="highlight">
+        We’re not just building gadgets — we’re creating experiences that keep you
+        healthy, connected, and ahead of the curve.
+      </p>
+    </div>
+   
+  </section>
+<footer class="footer">
+    <div class="footer-top">
+      <div class="logo-section1">
+        <img src="image 64.png" alt="Airnew Logo" class="logo1" />
+        <p class="animated-word">airnew</p>
+      </div>
+
+      <div class="footer-columns">
+        <div class="column">
+          <h3>Customer Service</h3>
+          <ul>
+            <li>Customer Service</li>
+            <li>My Account</li>
+            <li>Checkup</li>
+            <li>FAQ</li>
+            <li>Return</li>
+          </ul>
+        </div>
+        <div class="column">
+          <h3>Company</h3>
+          <ul>
+            <li>About Us</li>
+            <li>Blogs</li>
+            <li>Contact Us</li>
+            <li>Policy</li>
+          </ul>
+        </div>
+        <div class="column">
+          <h3>Our Information</h3>
+          <ul>
+            <li>Privacy</li>
+            <li>Terms & Condition</li>
+            <li>Customer Feedback</li>
+          </ul>
+        </div>
+        <div class="column">
+          <h3>Contact Details</h3>
+          <ul>
+            <li>Mobile: 123-456-789</li>
+            <li>Email: Airnew@gmail.com</li>
+            <li>Address: 12, North City-001</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 airnew.co. All rights reserved.</p><br>
+      <div class="footer-links">
+        <a href="#">Terms & Conditions ||</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    
+    </div>
+  </footer>
+    <script>
+         // Optional: Highlight active page dynamically
+document.querySelectorAll('.nav-item').forEach(item => {
+  item.addEventListener('click', () => {
+    document.querySelectorAll('.nav-item').forEach(i => i.classList.remove('active'));
+    item.classList.add('active');
+  });
+});
+
+    </script>
+</body>
+</html>

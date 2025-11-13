@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="blog.css">
+</head>
+<body>
+     <nav class="navbar">
+    <div class="logo-section">
+      <img src="image 64.png" alt="Airnew Logo" class="logo" />
+      <span class="brand-name">airnew</span>
+       <input type="text" placeholder="Search..." class="search-bar" />
+    </div>
+    <ul class="nav-links">
+       <li class="nav-item active"><a href="index.html">Home</a></li>
+      <li class="nav-item"><a href="product.html">Products</a></li>
+      <li class="nav-item"><a href="gallery.html">Gallery</a></li>
+      <li class="nav-item"><a href="#">Blogs</a></li>
+      <li class="nav-item"><a href="contact.html">Contact us</a></li>
+      <li class="nav-item"><a href="about.html">About us</a></li>
+    </ul>
+    <div class="nav-icons">
+     
+      <img src="Photo by Clem Onojeghuo.png" alt="Profile" class="icon profile" />
+      <span class="icon"><i class="fa-regular fa-heart" style="color:#2979FF;"></i></span>
+      <span class="icon"><i class="fa-solid fa-cart-shopping" style="color: #2979FF;"></i></span>
+      <span class="icon"><i class="fa-regular fa-bell" style="color: #2979FF;"></i></span>
+    </div>
+    </nav>
+ <header>
+    <h3>AirPods Blog</h3>
+    <p class="intro">
+      Welcome to your destination for updates, tips, and stories about AirPods, music, and wireless audio technology. Explore guides, comparisons, and lifestyle articles tailored for music lovers and tech enthusiasts.
+    </p>
+  </header>
+
+  <section class="cards">
+    <div class="card">
+      <img src="image 86.png" alt="Person with headphones at desk" />
+      <h3>1. AirPods Buying Guide:</h3>
+      <p><strong>Which Model Is Right for You?</strong></p>
+      <p>Compare AirPods, AirPods Pro, and AirPods Max to find the perfect fit for your lifestyle.</p>
+    </div>
+
+    <div class="card">
+      <img src="image 95.png" alt="Headphones on desk with keyboard" />
+      <h3>2. Tips & Tricks:</h3>
+      <p><strong>Get the Best Sound from Your AirPods</strong></p>
+      <p>Discover hidden features, sound settings, and hacks to maximize your AirPods experience.</p>
+    </div>
+  </section>
+<section class="airpods-section">
+    <div class="topic left">
+      <h2>3. AirPods Pro Noise Cancellation:</h2>
+      <h3>Is It Worth It?</h3>
+      <p>A deep dive into how Active Noise Cancellation works and when it makes the biggest difference.</p>
+    </div>
+
+    <div class="center-image">
+      <img src="image 96.png" alt="AirPods Pro close-up" />
+    </div>
+
+    <div class="topic right">
+      <h2>4. AirPods vs. Other Wireless Earbuds:</h2>
+      <h3>The Honest Comparison</h3>
+      <p>See how AirPods stack up against competitors in sound quality, design, and battery life.</p>
+    </div>
+  </section>
+<footer class="footer">
+    <div class="footer-top">
+      <div class="logo-section1">
+        <img src="image 64.png" alt="Airnew Logo" class="logo1" />
+        <p class="animated-word">airnew</p>
+      </div>
+
+      <div class="footer-columns">
+        <div class="column">
+          <h3>Customer Service</h3>
+          <ul>
+            <li>Customer Service</li>
+            <li>My Account</li>
+            <li>Checkup</li>
+            <li>FAQ</li>
+            <li>Return</li>
+          </ul>
+        </div>
+        <div class="column">
+          <h3>Company</h3>
+          <ul>
+            <li>About Us</li>
+            <li>Blogs</li>
+            <li>Contact Us</li>
+            <li>Policy</li>
+          </ul>
+        </div>
+        <div class="column">
+          <h3>Our Information</h3>
+          <ul>
+            <li>Privacy</li>
+            <li>Terms & Condition</li>
+            <li>Customer Feedback</li>
+          </ul>
+        </div>
+        <div class="column">
+          <h3>Contact Details</h3>
+          <ul>
+            <li>Mobile: 123-456-789</li>
+            <li>Email: Airnew@gmail.com</li>
+            <li>Address: 12, North City-001</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 airnew.co. All rights reserved.</p><br>
+      <div class="footer-links">
+        <a href="#">Terms & Conditions ||</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    
+    </div>
+  </footer>
+
+    <script>
+         // Optional: Highlight active page dynamically
+document.querySelectorAll('.nav-item').forEach(item => {
+  item.addEventListener('click', () => {
+    document.querySelectorAll('.nav-item').forEach(i => i.classList.remove('active'));
+    item.classList.add('active');
+  });
+});
+    </script>
+</body>
+</html>
